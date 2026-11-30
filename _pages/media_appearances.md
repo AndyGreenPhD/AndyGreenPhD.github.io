@@ -563,7 +563,7 @@ WSB TV - MARTA disagrees with experts calling its IT operation 'chaotic'
 
 **February 3**
 
-[WSB TV - MARTA network security followup](http://bcove.me/0zn81itq)
+WSB TV - MARTA network security followup
 
 ---
 
@@ -583,11 +583,11 @@ WXIA TV - Internet-connected Christmas Toys
 
 **November 26**
 
-[WSB TV - October 2015 Data Breach at the Georgia Secretary of State's Office](https://bcove.me/vmqdi7ra)
+WSB TV - October 2015 Data Breach at the Georgia Secretary of State's Office
 
 **November 16**
 
-[WSB TV - MARTA struggling to correct computer system security problems](https://www.wsbtv.com/videos/news/marta-struggling-to-correct-computer-system/vDfGcM/)
+[WSB TV - MARTA struggling to correct computer system security problems](https://web.archive.org/web/20151227182445/http://www.wsbtv.com/videos/news/marta-struggling-to-correct-computer-system/vDfGcM/)
 
 **September 30**
 
@@ -599,7 +599,7 @@ Fox 5 Atlanta TV - Twitter, Cyber Mobs
 
 **February 15**
 
-[Kennesaw State University - There’s No Free Lunch When Privacy is Involved](https://kennesawstatehootfeed.wordpress.com/2015/02/12/theres-no-free-lunch-when-privacy-is-involved/)
+[Kennesaw State University - There’s No Free Lunch When Privacy is Involved](https://web.archive.org/web/20160812205240/https://kennesawstatehootfeed.wordpress.com/2015/02/12/theres-no-free-lunch-when-privacy-is-involved/)
 
 **January 16**
 
