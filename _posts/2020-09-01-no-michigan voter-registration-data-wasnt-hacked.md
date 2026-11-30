@@ -2,16 +2,16 @@
 layout: post
 title: No, Michigan voter registration data wasn’t “hacked”
 date: 2020-09-01 # date of publication
-tags: 
-    -  Dark web
-    - Elections
-    - Social Networking Sites
-    - Voter registration data
-categories: 
-    - Analysis
-    - Media
-    - Research
-    - Tips
+tags:
+  - Dark web
+  - Elections
+  - Social Networking Sites
+  - Voter registration data
+categories:
+  - Analysis
+  - Media
+  - Research
+  - Tips
 #excerpt: "A brief summary or excerpt of the blog post goes here."
 ---
 
@@ -34,10 +34,10 @@ I believe today’s non-story can generously be described as misinformation, but
 
 So, what are average folks to do when faced with these types of situations? A few tips:
 
-* Learn to read everything with a critical eye. Do not believe everything you read.
-* Ask yourself if this generally aligns with what you believe to be true. Does this sound reasonable?
-* Verify stories yourself. Even if it comes from someone you know to be otherwise reputable and level-headed, that person may have been duped into sharing something that is not true.
-* Examine the account sharing the details for warning signs. Is the account new? Does it only “push” news items without engaging in conversation with others about it? Is it an older account that seems to have suddenly “sprung to life” after long periods of inactivity?
+- Learn to read everything with a critical eye. Do not believe everything you read.
+- Ask yourself if this generally aligns with what you believe to be true. Does this sound reasonable?
+- Verify stories yourself. Even if it comes from someone you know to be otherwise reputable and level-headed, that person may have been duped into sharing something that is not true.
+- Examine the account sharing the details for warning signs. Is the account new? Does it only “push” news items without engaging in conversation with others about it? Is it an older account that seems to have suddenly “sprung to life” after long periods of inactivity?
 
 Learning to discern between legitimate news and disinformation (or just misinformation) is not something that people naturally think about. We want to trust others. We want to believe that people are engaging in good faith and ascribe positive intent to their actions. And, for the VAST majority of instances, this is actually what is happening.
 

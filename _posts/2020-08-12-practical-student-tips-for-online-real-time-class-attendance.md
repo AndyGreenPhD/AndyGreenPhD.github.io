@@ -2,16 +2,16 @@
 layout: post
 title: Practical student tips for online, real-time class attendance
 date: 2020-08-12 # date of publication
-categories: 
-    - Academia
-    - Privacy
-    - Students
-    - Tips
-tags: 
-    - Decorum
-    - GoToMeeting
-    - Remote learning
-    - Zoom
+categories:
+  - Academia
+  - Privacy
+  - Students
+  - Tips
+tags:
+  - Decorum
+  - GoToMeeting
+  - Remote learning
+  - Zoom
 #excerpt: "A brief summary or excerpt of the blog post goes here."
 ---
 
@@ -49,9 +49,9 @@ The only exception here is for students who have been given permission by their 
 
 Professors are still learning how to conduct online, real-time classes. So, they may not have given any thought to this. Help them out by asking things like:
 
-* how they want students to ask questions. Should students use their mic or should they type questions in a chatbox?
-* what are expectations regarding camera and mic usage during class? Should the camera always be on, but the mic muted until the student speaks? How does the student get permission to speak using their mic? Do they use built-in “hand raised” functionality or ask to speak in the chatbox, for example?
-* will students be expected to share their screens during class? If so, think about the appearance of your screen’s desktop through the lenses of privacy and decorum discussed above, and take steps to ensure it’s “clean” before you share your screen.
+- how they want students to ask questions. Should students use their mic or should they type questions in a chatbox?
+- what are expectations regarding camera and mic usage during class? Should the camera always be on, but the mic muted until the student speaks? How does the student get permission to speak using their mic? Do they use built-in “hand raised” functionality or ask to speak in the chatbox, for example?
+- will students be expected to share their screens during class? If so, think about the appearance of your screen’s desktop through the lenses of privacy and decorum discussed above, and take steps to ensure it’s “clean” before you share your screen.
 
 ## Summary
 

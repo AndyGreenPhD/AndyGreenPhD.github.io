@@ -3,9 +3,9 @@ layout: post
 title: Georgia SB 315 - A deeper dive
 date: 2018-02-02
 categories:
-    - Legislation
+  - Legislation
 tags:
-    - Computer crimes
+  - Computer crimes
 ---
 
 NOTE: You can find my original post about SB 315 [here](/blog/2018/01/20/georgia-sb-315-a-quick-analysis/).

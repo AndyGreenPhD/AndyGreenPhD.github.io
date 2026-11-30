@@ -3,12 +3,12 @@ layout: post
 title: Thoughts about the &#8220;Textalyzer&#8221;
 date: 2017-10-30
 categories:
-    - Legislation
+  - Legislation
 tags:
-    - Biometrics
-    - Cell phone
-    - Distracted driving
-    - Privacy
+  - Biometrics
+  - Cell phone
+  - Distracted driving
+  - Privacy
 ---
 
 Over the weekend, I saw coverage in the local media (<http://www.wsbtv.com/news/local/textalyzer-for-texting-drivers-new-tech-aims-to-cut-down-on-distracted-drivers/630926836>) about the “Textalyzer,” a device that can be used to determine whether someone operating a motor vehicle was engaged in “distracted driving” by using their cell phone at the time of an accident. Advocates are pushing for state laws to be modified so that law enforcement can use the “Textalyzer” at the scene of the accident, drawing parallels between it and field sobriety tests like breathalyzers.

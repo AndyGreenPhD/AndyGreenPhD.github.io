@@ -3,9 +3,9 @@ layout: post
 title: AP article about SB&nbsp;315
 date: 2018-02-26
 categories:
-    - Media
+  - Media
 tags:
-    - Computer crimes
+  - Computer crimes
 ---
 
 I was recently interviewed by AP news reporter R.J. Rico for an article about SB 315.

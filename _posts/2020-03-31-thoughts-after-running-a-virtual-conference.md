@@ -2,13 +2,13 @@
 layout: post
 title: Thoughts after running a virtual conference
 date: 2020-03-31 # date of publication
-categories: 
-    - Conferences
-tags: 
-    - BSides
-    - Conference
-    - Slack
-    - Zoom
+categories:
+  - Conferences
+tags:
+  - BSides
+  - Conference
+  - Slack
+  - Zoom
 #excerpt: "A brief summary or excerpt of the blog post goes here."
 ---
 

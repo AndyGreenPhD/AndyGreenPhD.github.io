@@ -3,12 +3,12 @@ layout: post
 title: Google and Microsoft ask Governor Deal to veto SB&nbsp;315
 date: 2018-04-25
 categories:
-    - Legislation
-    - Research
+  - Legislation
+  - Research
 tags:
-    - Computer crimes
-    - Information security
-    - Policy
+  - Computer crimes
+  - Information security
+  - Policy
 ---
 
 On April 16th, Google and Microsoft jointly sent a [letter](https://andygreenphd.wordpress.com/wp-content/uploads/2018/04/google_microsoft_sb315_veto_letter.pdf "google_microsoft_sb315_veto_letter") to Governor Nathan Deal, asking him to veto SB 315. The letter was also sent to [Attorney General Chris Carr](https://law.georgia.gov/), [Senator Bruce Thompson](http://www.senate.ga.gov/senators/en-US/member.aspx?Member=844), [Representative Christian Coomer](http://www.house.ga.gov/Representatives/en-US/member.aspx?Member=756&Session=24), and [Representative Ed Setzler](http://www.house.ga.gov/Representatives/en-US/member.aspx?Member=203&Session=23).

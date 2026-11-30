@@ -3,11 +3,11 @@ layout: post
 title: IT Bootcamp workshop
 date: 2018-04-25
 categories:
-    - Academia
+  - Academia
 tags:
-    - Information technology
-    - Mentoring
-    - Students
+  - Information technology
+  - Mentoring
+  - Students
 ---
 
 [ ![NetTopo_1](/assets/img/2018-04-25-nettopo_11.jpg)](/assets/img/2018-04-25-nettopo_1.jpg)

@@ -2,7 +2,7 @@
 layout: page
 title: Media
 permalink: /media_appearances/
-description: 'Here is a list of my media contributions.'
+description: "Here is a list of my media contributions."
 nav: true
 nav_order: 5
 ---
@@ -27,33 +27,33 @@ nav_order: 5
 
 **May 9**
 
-[WXIA TV -  Canvas platform back online after cyber breach](https://www.youtube.com/watch?v=yzXEbVH9f3g)
+[WXIA TV - Canvas platform back online after cyber breach](https://www.youtube.com/watch?v=yzXEbVH9f3g)
 
 ---
 
 # 2025
 
-**November 20** 
+**November 20**
 
 [WXIA TV "The Take" - The causes of internet outages and how to prevent them](https://www.11alive.com/video/news/11alive-news-the-take-the-causes-of-internet-outages-and-how-to-prevent-them-112025/85-8e6b6fa5-1efd-424f-ada5-1ef8f5176537)
 
-**November 13** 
+**November 13**
 
 [WXIA TV "The Take" - The dangers of deepfakes](https://www.11alive.com/video/news/11alive-news-the-take-the-dangers-of-deepfakes-111325/85-dca19c98-3087-436c-a2b2-17c737bd2909)
 
-**October 21** 
+**October 21**
 
 [WXIA TV "The Take" - Amazon tech outage: Inside what happened](https://www.11alive.com/video/news/11alive-news-the-take-amazon-tech-outage-inside-what-happened-102125/85-ce19e005-2d40-4ab3-aaa0-dd550ed8296f)
 
-**September 24** 
+**September 24**
 
 [WXIA TV "The Take" - Secret Service finds NYC SIM farm threat](https://www.youtube.com/watch?v=FYMJME3gojQ)
 
-**June 19** 
+**June 19**
 
 [WXIA TV "The Take" - NBS News poll on AI use in American society](https://www.11alive.com/video/entertainment/television/programs/the-take/11alive-news-the-take/85-65d85ba9-8605-461b-ae84-f9ed6d46dece) (interview is approximately 31 minutes in)
 
-**May 3** 
+**May 3**
 
 [WXIA TV - Cobb County cyberattack - Group demands ransom](https://www.youtube.com/watch?v=ZYS_lDJrhhc)
 
@@ -72,6 +72,7 @@ nav_order: 5
 **November 19**
 
 WSB TV - Discord Security
+
 <div class="row mt-3">
 <div class="col-sm mt-3 mt-md-0">
         {% include video.liquid path="assets/video/11.19.2024_wsb_tv_interview.mp4" class="img-fluid rounded z-depth-1" controls=true %}
@@ -81,6 +82,7 @@ WSB TV - Discord Security
 **October 17**
 
 WSB TV - password fatigue
+
 <div class="row mt-3">
 <div class="col-sm mt-3 mt-md-0">
         {% include video.liquid path="assets/video/11.17.2024_wsb_tv_interview.mp4" class="img-fluid rounded z-depth-1" controls=true %}
@@ -110,6 +112,7 @@ WSB TV - password fatigue
 **July 19**
 
 WSB TV - Crowdstrike outage
+
 <div class="row mt-3">
 <div class="col-sm mt-3 mt-md-0">
         {% include video.liquid path="assets/video/7.19.2024_wsb_tv_interview.mp4" class="img-fluid rounded z-depth-1" controls=true %}
@@ -127,6 +130,7 @@ WSB TV - Crowdstrike outage
 **March 21**
 
 WSB TV - TikTok Federal legislation
+
 <div class="row mt-3">
 <div class="col-sm mt-3 mt-md-0">
         {% include video.liquid path="assets/video/3.21.2024_wsb_tv_interview.mp4" class="img-fluid rounded z-depth-1" controls=true %}
@@ -136,6 +140,7 @@ WSB TV - TikTok Federal legislation
 **February 27**
 
 WSB TV - Fulton County ransomware attack
+
 <div class="row mt-3">
 <div class="col-sm mt-3 mt-md-0">
         {% include video.liquid path="assets/video/2.27.2024_wsb_tv_interview.mp4" class="img-fluid rounded z-depth-1" controls=true %}
@@ -153,7 +158,6 @@ WSB TV - Fulton County ransomware attack
 **January 30**
 
 [WXIA TV - Fulton County ransomware attack](https://www.11alive.com/article/tech/cybersecurity-experts-weigh-in-on-fulton-cyber-attack/85-c0798d8e-da81-4e6f-b3b8-0285050ed5c0)
-
 
 ---
 
@@ -571,7 +575,7 @@ WXIA TV - Internet-connected Christmas Toys
 
 **December 16**
 
-[Coles College of Business - Expert Advice:  How to keep kids safe with tech toys this season](/assets/pdf/2015-12-16-coles-college-of-business-expert-advice-how-to-keep-kids-safe-with-tech.pdf)
+[Coles College of Business - Expert Advice: How to keep kids safe with tech toys this season](/assets/pdf/2015-12-16-coles-college-of-business-expert-advice-how-to-keep-kids-safe-with-tech.pdf)
 
 **December**
 

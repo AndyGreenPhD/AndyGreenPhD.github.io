@@ -2,9 +2,9 @@
 layout: post
 title: How to “hack the vote” – Georgia style
 date: 2020-10-17 # date of publication
-categories: 
-    - Analysis
-    - Tips
+categories:
+  - Analysis
+  - Tips
 ---
 
 The upcoming election has already garnered a lot of attention. People are concerned about the voting process and ensuring their vote gets counted. Below are my steps for voters to “hack the vote” and verify that their vote was received and counted, following the ballot management process every step along the way. Following these steps will allow voters to escape long lines at early voting or on election day and will allow voters a way to monitor the status of their vote from start to finish!
@@ -21,7 +21,7 @@ It’s simple, really.
 
 **I’m a hacker.**
 
-No, I’m not a *criminal*.
+No, I’m not a _criminal_.
 
 I’m a hacker and have been going back to my pre-teen days. Hackers like to find ways to take advantage of existing processes and make them do things to make their lives easier. Hackers like to find shortcuts and angles that enable them to get things done quickly and easily. Hackers tend to distrust authority and want to keep an eye on things when they can. So, when it comes to something as important as voting and ensuring your vote gets counted, you can bet the house that I’m going to hack a solution that allows me to vote easily, securely, efficiently, and with the appropriate oversight of election officials. It’s not that I think any of the people involved in the voting process are dishonest and would deliberately do anything to cause my vote not to be counted. It goes back to what I mentioned before – I’m a hacker, and I have a general distrust of authority in general!
 
@@ -33,35 +33,35 @@ Any Georgia citizen can request an absentee ballot be mailed to them by using a 
 
 ![Image of a screen](/assets/img/2020-10-17-1.png)
 
-After the website locates your record, you will be taken to the page that allows you to make the actual ballot request.  On this page, you can request that your ballot be mailed to the permanent address on file or to a temporary address in case you are away and unable to get your mail at your permanent address.  You will also be asked to provide contact details in case elections officials need to reach you.  Next, you will be given the option to request automatic mailing of absentee ballots for future elections if you fall into one of the listed categories.  Finally, you click the affirmation box and then click the “SUBMIT” button to make your request.  The page looks similar to this:
+After the website locates your record, you will be taken to the page that allows you to make the actual ballot request. On this page, you can request that your ballot be mailed to the permanent address on file or to a temporary address in case you are away and unable to get your mail at your permanent address. You will also be asked to provide contact details in case elections officials need to reach you. Next, you will be given the option to request automatic mailing of absentee ballots for future elections if you fall into one of the listed categories. Finally, you click the affirmation box and then click the “SUBMIT” button to make your request. The page looks similar to this:
 
 ![Image of a screen](/assets/img/2020-10-17-2.png)
 
-Success!  You have now requested your absentee ballot to be mailed to you!  But, how do you know that the request is being acted on, and what’s happening with it?
+Success! You have now requested your absentee ballot to be mailed to you! But, how do you know that the request is being acted on, and what’s happening with it?
 
 ## Step two – Create an account on the Georgia Ballottrax website
 
-The Georgia Secretary of State’s office has partnered with BallotTrax, an absentee ballot tracking website, to provide voters details on their absentee ballot status.  Voters can create an account on the website and receive status updates on their ballot.  The URL is https://georgia.ballottrax.net
+The Georgia Secretary of State’s office has partnered with BallotTrax, an absentee ballot tracking website, to provide voters details on their absentee ballot status. Voters can create an account on the website and receive status updates on their ballot. The URL is https://georgia.ballottrax.net
 
-To begin the process, supply the details asked for on the front page (name, DOB, Zip Code).  NOTE:  This will only work if a voter has completed step one and submitted their absentee ballot request.  The page will look similar to this:
+To begin the process, supply the details asked for on the front page (name, DOB, Zip Code). NOTE: This will only work if a voter has completed step one and submitted their absentee ballot request. The page will look similar to this:
 
 ![Image of a screen](/assets/img/2020-10-17-3.png)
 
-On your first visit to the site, you will be given the option to “opt-in” to receive update notifications via email and SMS.  I chose the email option and received an initial email almost immediately:
+On your first visit to the site, you will be given the option to “opt-in” to receive update notifications via email and SMS. I chose the email option and received an initial email almost immediately:
 
-Additionally, the BallotTrax website will show you the status of your ballot request.  It will look similar to this:
+Additionally, the BallotTrax website will show you the status of your ballot request. It will look similar to this:
 
 ![Image of a screen](/assets/img/2020-10-17-4.png)
 
-Additionally, the BallotTrax website will show the voter the status of their ballot request.  It will look similar to this:
+Additionally, the BallotTrax website will show the voter the status of their ballot request. It will look similar to this:
 
 ![Image of a screen](/assets/img/2020-10-17-5.png)
 
-Notice the section that my ballot has been accepted is greyed out, indicating my ballot has not yet been received and accepted by my county elections officials.  This is accurate, as I have not yet submitted my ballot.  Now voters know the status of their absentee ballot request!
+Notice the section that my ballot has been accepted is greyed out, indicating my ballot has not yet been received and accepted by my county elections officials. This is accurate, as I have not yet submitted my ballot. Now voters know the status of their absentee ballot request!
 
 ## Step three – Hand-deliver your absentee ballot to your county election officials.
 
-County election officials are offering secure ballot drop-off locations.  Voters can choose to deliver in-person during office hours or take advantage of after-hours secure ballot drop boxes.  These locations vary by county, so voters will need to contact their county election office to get the location details.  Voters can find the contact details for their county election office by visiting https://georgia.gov/locate-county-registrars-office
+County election officials are offering secure ballot drop-off locations. Voters can choose to deliver in-person during office hours or take advantage of after-hours secure ballot drop boxes. These locations vary by county, so voters will need to contact their county election office to get the location details. Voters can find the contact details for their county election office by visiting https://georgia.gov/locate-county-registrars-office
 
 Once voters have dropped their ballot off, they can use the BallotTrax website to monitor its status or wait for a notification email or SMS message if they chose either of those options. Voters can update their notification preferences in the Ballottrax website at any time.
 

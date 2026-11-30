@@ -3,9 +3,9 @@ layout: post
 title: Update on Georgia SB 315 &#8211; Going from bad to&nbsp;worse
 date: 2018-03-15
 categories:
-    - Legislation
+  - Legislation
 tags:
-    - Computer crimes
+  - Computer crimes
 ---
 
 During the House subcommittee meeting on Wednesday, 3/14, multiple amendments were proposed to the Senate version of SB 315. I can only describe these amendments as making a bad bill even worse.

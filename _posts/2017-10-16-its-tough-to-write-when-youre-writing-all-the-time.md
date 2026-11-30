@@ -3,9 +3,9 @@ layout: post
 title: It&#8217;s tough to write, when you&#8217;re writing all the&nbsp;time!
 date: 2017-10-16
 categories:
-    - Academia
+  - Academia
 tags:
-    - Personal
+  - Personal
 ---
 
 Over the years, I’ve attempted (unsuccessfully) to commit to some type of regular blogging effort.

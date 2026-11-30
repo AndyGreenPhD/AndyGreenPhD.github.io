@@ -3,11 +3,11 @@ layout: post
 title: They don&#8217;t put me on TV when good things&nbsp;happen&#8230;
 date: 2018-03-25
 categories:
-    - Legislation
-    - Privacy
+  - Legislation
+  - Privacy
 tags:
-    - Personal
-    - Policy
+  - Personal
+  - Policy
 ---
 
 So, it's been a busy few days for me. The city of Atlanta's ongoing ransomware attack has local media doing what they do, which has led to me doing on-camera interviews with all of the local TV stations.
@@ -18,13 +18,11 @@ This exchange has been rolling around the back of my head the past few days, and
 
 In the past few days, for example - the following events have taken place:
 
-  * Ransomware attack on the city of Atlanta, which appears to be the result of vulnerable systems being exposed to the Internet (think RDP and SMB v1)
-  * The Georgia Legislature continues to move forward with Senate Bill 315
-  * The IETF approved version 1.3 of the TLS protocol.
-  * The CLOUD act was signed into law as part of an omnibus funding bill designed to prevent a partial government shutdown due to lack of funding.
-  * Both SESTA and FOSTA bills are on their way to President Trump's desk for eventual signature.
-
-
+- Ransomware attack on the city of Atlanta, which appears to be the result of vulnerable systems being exposed to the Internet (think RDP and SMB v1)
+- The Georgia Legislature continues to move forward with Senate Bill 315
+- The IETF approved version 1.3 of the TLS protocol.
+- The CLOUD act was signed into law as part of an omnibus funding bill designed to prevent a partial government shutdown due to lack of funding.
+- Both SESTA and FOSTA bills are on their way to President Trump's desk for eventual signature.
 
 Why should I - or any of us, for that matter - care about any of these things?
 

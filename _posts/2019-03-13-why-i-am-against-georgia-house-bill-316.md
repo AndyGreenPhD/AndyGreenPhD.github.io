@@ -2,11 +2,11 @@
 layout: post
 title: Why I am against Georgia House Bill 316
 date: 2019-03-13 # date of publication
-categories: 
-    - Legislation
-tags: 
-    - audit
-    - voting
+categories:
+  - Legislation
+tags:
+  - audit
+  - voting
 #excerpt: "A brief summary or excerpt of the blog post goes here."
 ---
 
@@ -23,7 +23,7 @@ A section of HB 316 seeks to replace the existing DRE equipment with ballot-mark
 
 The problem with this process is that the voter cannot read the barcode, and thus cannot verify that the data contained there is accurate. The voter has to trust the software being used to generate the barcode on the paper record. I am not aware of any voting system vendor that has released any of their software for public review. All that we have to work with is assurances from these vendors that the code is secure and incapable of being attacked, and that they take security seriously.
 
-Voting security experts have raised concerns with the use of BMDs with barcode outputs, and assert they are not trustworthy enough at this point to warrant use in future elections ([Alex Halderman](https://jhalderm.com/pub/misc/fsgg-voting-written19.pdf),  [Matt Blaze](https://web.archive.org/web/20190101094754/https://oversight.house.gov/wp-content/uploads/2017/11/Blaze-UPenn-Statement-Voting-Machines-11-29.pdf), and [others](https://www.scribd.com/document/397049397/Experts-Letter-FINAL)). In 2018, the National Academy of Sciences released a study on how to best secure the voting process. Their recommendations, which have been [echoed by other voting security experts](https://twitter.com/i/web/status/1097697966150897665), are to use hand-marked optical-scan paper ballots and risk-limiting audits.
+Voting security experts have raised concerns with the use of BMDs with barcode outputs, and assert they are not trustworthy enough at this point to warrant use in future elections ([Alex Halderman](https://jhalderm.com/pub/misc/fsgg-voting-written19.pdf), [Matt Blaze](https://web.archive.org/web/20190101094754/https://oversight.house.gov/wp-content/uploads/2017/11/Blaze-UPenn-Statement-Voting-Machines-11-29.pdf), and [others](https://www.scribd.com/document/397049397/Experts-Letter-FINAL)). In 2018, the National Academy of Sciences released a study on how to best secure the voting process. Their recommendations, which have been [echoed by other voting security experts](https://twitter.com/i/web/status/1097697966150897665), are to use hand-marked optical-scan paper ballots and risk-limiting audits.
 
 The current bill under consideration by the Georgia Assembly is a step in the wrong direction, in my opinion. Moving the state towards BMD usage with barcode output goes directly against the recommendations of multiple experts on the topic, and does little to improve the security of our voting process.
 

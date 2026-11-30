@@ -3,9 +3,9 @@ layout: post
 title: Georgia SB 315 &#8211; A quick&nbsp;analysis
 date: 2018-01-20
 categories:
-    - Legislation
+  - Legislation
 tags:
-    - Computer crimes
+  - Computer crimes
 ---
 
 [SB 315](http://www.legis.ga.gov/Legislation/en-US/display/20172018/SB/315) is a bill currently under consideration in the Georgia Legislature.

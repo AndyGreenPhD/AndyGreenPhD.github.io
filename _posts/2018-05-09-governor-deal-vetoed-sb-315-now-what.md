@@ -3,9 +3,9 @@ layout: post
 title: Governor Deal vetoed SB 315. Now&nbsp;what?
 date: 2018-05-09
 categories:
-    - Legislation
+  - Legislation
 tags:
-    - Policy
+  - Policy
 ---
 
 Tuesday afternoon, Georgia Governor Nathan Deal [announced he had vetoed SB 315](https://gov.georgia.gov/press-releases/2018-05-08/deal-issues-2018-veto-statements).

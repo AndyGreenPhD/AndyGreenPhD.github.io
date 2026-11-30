@@ -3,9 +3,9 @@ layout: post
 title: An infrequent blogger
 date: 2011-03-13
 categories:
-    - Uncategorized
+  - Uncategorized
 tags:
-    - Personal
+  - Personal
 ---
 
 I’m a fairly busy guy - between work, side projects, soccer, and life in general I tend to stay busier than I probably should.

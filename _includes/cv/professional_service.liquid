@@ -19,7 +19,7 @@
           {% assign start_date = start_date | strip %}
           {% assign end_date = end_date | strip %}
 
-          {% assign month_names = "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec" | split: ',' %}
+          {% assign month_names = 'Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec' | split: ',' %}
 
           {% if entry.date %}
             {% assign date_parts = entry.date | split: '-' %}

@@ -3,9 +3,9 @@ layout: post
 title: WSB interview about MARTA IT infrastructure&nbsp;issues
 date: 2018-02-22
 categories:
-    - Media
+  - Media
 tags:
-    - MARTA
+  - MARTA
 ---
 
 I was interviewed by [WSB reporter Richard Belcher](http://www.wsbtv.com/richard-belcher) about IT infrastructure concerns at MARTA. In this interview, we talked about the excessive amount of time MARTA claims it needs to complete the RFP process.

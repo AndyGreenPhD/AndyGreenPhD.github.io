@@ -2,7 +2,7 @@
 layout: page
 title: Sayings
 permalink: /sayings/
-description: 'I’m going to try to capture clever sayings and witticisms here.  They may or may not be infosec-related, but they all manage to say something in a way I find clever, thoughtful, insightful, funny, etc…'
+description: "I’m going to try to capture clever sayings and witticisms here.  They may or may not be infosec-related, but they all manage to say something in a way I find clever, thoughtful, insightful, funny, etc…"
 nav: true
 nav_order: 6
 ---
@@ -31,6 +31,6 @@ nav_order: 6
 
 **Me, 2020**
 
->  The goal of a career in security needs to be actually becoming part of the business by enabling secure methods of achieving business goals. We’re not outside the business, guarding. We’re inside the business, guiding.
+> The goal of a career in security needs to be actually becoming part of the business by enabling secure methods of achieving business goals. We’re not outside the business, guarding. We’re inside the business, guiding.
 
 **Jeff Rogers (@6thfairway)** - [https://twitter.com/6thFairway/status/1187140032714498048](https://twitter.com/6thFairway/status/1187140032714498048)

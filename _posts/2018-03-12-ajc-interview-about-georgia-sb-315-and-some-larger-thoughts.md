@@ -3,9 +3,9 @@ layout: post
 title: AJC interview about Georgia SB 315, and some larger&nbsp;thoughts
 date: 2018-03-12
 categories:
-    - Legislation
+  - Legislation
 tags:
-    - Computer crimes
+  - Computer crimes
 ---
 
 I was recently interviewed about Georgia SB 315 by Mark Niesse, a governmental reporter for the AJC.

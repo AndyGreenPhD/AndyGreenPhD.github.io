@@ -3,9 +3,9 @@ layout: post
 title: SB 315 - Senate wrapup
 date: 2018-02-19
 categories:
-    - Legislation
+  - Legislation
 tags:
-    - Computer crimes
+  - Computer crimes
 ---
 
 Friday, the Georgia Senate passed [SB 315](http://www.legis.ga.gov/legislation/en-US/Display/20172018/SB/315), sending it to the House for consideration. The final vote was 41-11.

@@ -3,11 +3,11 @@ layout: post
 title: How academic competitions help&nbsp;students
 date: 2018-02-06
 categories:
-    - Media
+  - Media
 tags:
-    - Red team
-    - SECCDC
-    - Students
+  - Red team
+  - SECCDC
+  - Students
 ---
 
 Here is an article from May 2017, written by my friend Jen Leggio ([@mediaphyter](https://twitter.com/mediaphyter)).
