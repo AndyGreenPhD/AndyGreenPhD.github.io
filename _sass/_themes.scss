@@ -206,3 +206,36 @@ html[data-theme-setting="light"] {
 #light-toggle:hover .fa-half-sun-moon::after {
   color: var(--global-theme-color);
 }
+
+// -----------------------------------------------------------------------------
+// Site fix: CV list and date-column styling without Bootstrap compat.
+// The first three rules match the fix in al_folio_cv 1.0.3 (unreleased as of
+// Nov 2026); remove them once the Gemfile pins al_folio_cv >= 1.0.3.
+// The date-column rules keep long date ranges from overlapping entry titles.
+// -----------------------------------------------------------------------------
+table.table-cv td,
+table.table-cv th {
+  border-top: 0;
+}
+.cv ul.list-group {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.cv ul.list-group > li.list-group-item {
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+.cv ul.list-group-flush > li.list-group-item:last-child {
+  border-bottom: 0;
+}
+.cv .row > .date-column {
+  flex: 0 0 max(16.6667%, 9.5rem);
+  max-width: none;
+  padding-right: 1rem;
+}
+.cv .row > .date-column + div {
+  flex: 1 1 0%;
+  max-width: none;
+  min-width: 0;
+}
