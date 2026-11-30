@@ -391,7 +391,7 @@ WSB TV - Fulton County ransomware attack
 
 **May 2**
 
-[Deseret News - What we can learn from the good-guy hackers](www.deseretnews.com/article/900017499/heres-what-we-can-learn-from-the-good-guy-hackers.html)
+[Deseret News - What we can learn from the good-guy hackers](https://www.deseretnews.com/article/900017499/heres-what-we-can-learn-from-the-good-guy-hackers.html)
 
 **May 1**
 
@@ -443,7 +443,7 @@ WSB TV - Fulton County ransomware attack
 
 **March 26**
 
-[WXIA TV - Recovery from Atlanta cyber attack could take months](www.11alive.com/video/news/local/cyber-security-expert-full-recovery-from-atlanta-cyber-attack-could-take-months/85-8048003)
+[WXIA TV - Recovery from Atlanta cyber attack could take months](https://www.11alive.com/video/news/local/cyber-security-expert-full-recovery-from-atlanta-cyber-attack-could-take-months/85-8048003)
 
 **March 25**
 
@@ -459,7 +459,7 @@ WSB TV - Fulton County ransomware attack
 
 **March 23**
 
-[WSB TV - MARTA study show transit agency had severe IT security problem](www.wsbtv.com/video?videoId=720806204&videoVersion=1.0)
+[WSB TV - MARTA study show transit agency had severe IT security problem](https://www.wsbtv.com/video?videoId=720806204&videoVersion=1.0)
 
 **March 22**
 
@@ -483,7 +483,7 @@ WSB TV - Fulton County ransomware attack
 
 **February 21**
 
-[WSB TV - IT expert criticizes how long MARTA is taking to correct problems that could affect riders](www.wsbtv.com/video?videoId=704630160&videoVersion=1.0)
+[WSB TV - IT expert criticizes how long MARTA is taking to correct problems that could affect riders](https://www.wsbtv.com/video?videoId=704630160&videoVersion=1.0)
 
 **February 15**
 
@@ -503,15 +503,15 @@ WSB TV - Fulton County ransomware attack
 
 **November 13**
 
-[WSB TV - Confidential report shows MARTA paid contractor multimillion dollar contract after repeatedly not doing work](2wsb.tv/2mnI9HM)
+[WSB TV - Confidential report shows MARTA paid contractor multimillion dollar contract after repeatedly not doing work](https://2wsb.tv/2mnI9HM)
 
 **October 11**
 
-[CBS46 TV - Trust and Caution](www.cbs46.com/clip/13806833/trust-and-caution)
+[CBS46 TV - Trust and Caution](https://www.cbs46.com/clip/13806833/trust-and-caution)
 
 **October 5**
 
-[WSB TV - MARTA confirms exit of executive in charge of troubled IT system](2wsb.tv/2kr7z6n)
+[WSB TV - MARTA confirms exit of executive in charge of troubled IT system](https://2wsb.tv/2kr7z6n)
 
 **June 21**
 
@@ -519,7 +519,7 @@ WSB TV - Fulton County ransomware attack
 
 **June 20**
 
-[CBS46 TV - Karen Handel defeats Jon Ossoff in Georgia's 6th District (segment begins around the 8:08 mark)](www.cbs46.com/clip/13429590/karen-handel-defeats-jon-ossoff-in-georgias-6th-district)
+[CBS46 TV - Karen Handel defeats Jon Ossoff in Georgia's 6th District (segment begins around the 8:08 mark)](https://www.cbs46.com/clip/13429590/karen-handel-defeats-jon-ossoff-in-georgias-6th-district)
 
 **May 24**
 
@@ -547,7 +547,7 @@ WSB TV - MARTA disagrees with experts calling its IT operation 'chaotic'
 
 **January 2**
 
-[WSB TV - MARTA hearing at Georgia State Capitol](www.wsbtv.com/video?videoId=481264570&videoVersion=1.0)
+[WSB TV - MARTA hearing at Georgia State Capitol](https://www.wsbtv.com/video?videoId=481264570&videoVersion=1.0)
 
 ---
 
@@ -555,7 +555,7 @@ WSB TV - MARTA disagrees with experts calling its IT operation 'chaotic'
 
 **December 15**
 
-[WXIA TV - Yahoo says hackers stole information from over 1 billion accounts](www.11alive.com/news/yahoo-says-hackers-stole-information-from-over-1-billion-accounts/370167219)
+[WXIA TV - Yahoo says hackers stole information from over 1 billion accounts](https://www.11alive.com/news/yahoo-says-hackers-stole-information-from-over-1-billion-accounts/370167219)
 
 **October 21**
 
@@ -583,11 +583,11 @@ WXIA TV - Internet-connected Christmas Toys
 
 **November 26**
 
-[WSB TV - October 2015 Data Breach at the Georgia Secretary of State's Office](bcove.me/vmqdi7ra)
+[WSB TV - October 2015 Data Breach at the Georgia Secretary of State's Office](https://bcove.me/vmqdi7ra)
 
 **November 16**
 
-[WSB TV - MARTA struggling to correct computer system security problems](www.wsbtv.com/videos/news/marta-struggling-to-correct-computer-system/vDfGcM/)
+[WSB TV - MARTA struggling to correct computer system security problems](https://www.wsbtv.com/videos/news/marta-struggling-to-correct-computer-system/vDfGcM/)
 
 **September 30**
 
@@ -599,11 +599,11 @@ Fox 5 Atlanta TV - Twitter, Cyber Mobs
 
 **February 15**
 
-[Kennesaw State University - There’s No Free Lunch When Privacy is Involved](kennesawstatehootfeed.wordpress.com/2015/02/12/theres-no-free-lunch-when-privacy-is-involved/)
+[Kennesaw State University - There’s No Free Lunch When Privacy is Involved](https://kennesawstatehootfeed.wordpress.com/2015/02/12/theres-no-free-lunch-when-privacy-is-involved/)
 
 **January 16**
 
-[Kennesaw State University - Blackhat, Whitehat: Understanding Cyber Lingo](kennesawstatehootfeed.wordpress.com/2015/01/16/blackhat-whitehat-understanding-cyber-lingo/)
+[Kennesaw State University - Blackhat, Whitehat: Understanding Cyber Lingo](https://kennesawstatehootfeed.wordpress.com/2015/01/16/blackhat-whitehat-understanding-cyber-lingo/)
 
 ---
 
@@ -611,4 +611,4 @@ Fox 5 Atlanta TV - Twitter, Cyber Mobs
 
 **December 14**
 
-[WSB TV - Fake Twitter Account Causing Headaches for Local Police Department](www.wsbtv.com/videos/news/fake-twitter-account-causing-headaches-for-local/vC5LLX/)
+[WSB TV - Fake Twitter Account Causing Headaches for Local Police Department](https://www.wsbtv.com/videos/news/fake-twitter-account-causing-headaches-for-local/vC5LLX/)
