@@ -7,7 +7,11 @@ design:
 
   typography:
     font_family:
-      body: Latin Modern Roman
+      body: Libertinus Serif
+      name: Libertinus Serif
+      headline: Libertinus Serif
+      connections: Libertinus Serif
+      section_titles: Libertinus Serif
     font_size:
       body: 12pt
 
