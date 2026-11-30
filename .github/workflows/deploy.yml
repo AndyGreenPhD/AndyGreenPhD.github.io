@@ -56,12 +56,20 @@ on:
       - "!docs/INSTALL.md"
       - "!README.md"
   workflow_dispatch:
+  # Redeploy after "Render a CV" commits a new PDF. That commit is pushed with
+  # GITHUB_TOKEN, which does not trigger the push event above.
+  workflow_run:
+    workflows: ["Render a CV"]
+    types: [completed]
+    branches: [main]
 
 permissions:
   contents: write
 
 jobs:
   deploy:
+    # Skip redeploys when the CV render did not succeed (e.g., nothing changed).
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     # available images: https://github.com/actions/runner-images#available-images
     runs-on: ubuntu-latest
     steps:
