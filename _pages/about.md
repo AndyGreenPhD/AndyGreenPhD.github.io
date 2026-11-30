@@ -9,9 +9,9 @@ profile:
   image: prof_pic.jpg
   image_circular: true # crops the image to make it circular
   # more_info: >
-    #<p>555 your office number</p>
-    #<p>123 your address street</p>
-    #<p>Your City, State 12345</p>
+  #<p>555 your office number</p>
+  #<p>123 your address street</p>
+  #<p>Your City, State 12345</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -34,4 +34,3 @@ Before transitioning to full-time academia, Green spent more than twenty years i
 Green’s academic research examines the connections between information security, privacy, and public policy. His work has appeared in leading peer-reviewed journals, and he has co-authored several textbooks used in university courses worldwide. He also provides expert analysis and commentary on cybersecurity for various media outlets.
 
 He currently serves as President of the Special Interest Group on Information Security and Privacy (SIG SEC) within the Association for Information Systems (AIS), an international association of information systems scholars that named him a Distinguished Member in 2025.
-

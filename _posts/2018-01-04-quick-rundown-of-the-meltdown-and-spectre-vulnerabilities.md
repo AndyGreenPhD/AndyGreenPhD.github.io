@@ -3,9 +3,9 @@ layout: post
 title: Quick rundown of the Meltdown and Spectre&nbsp;vulnerabilities
 date: 2018-01-04
 categories:
-    - Research
+  - Research
 tags:
-    - Vulnerabilities
+  - Vulnerabilities
 ---
 
 Yesterday, news broke about two new vulnerabilities, dubbed “Meltdown” and “Spectre”. The vulnerabilities are present in CPU chips produced by Intel, AMD, and ARM. To give you an understanding of the scope of the problem, almost every computing device you own - desktop computer, laptop computer, tablet computer, and even cell phone - relies on one of these chips. The “Meltdown” vulnerability is present only in Intel chips, while the “Spectre” vulnerability is present in all three chipsets.

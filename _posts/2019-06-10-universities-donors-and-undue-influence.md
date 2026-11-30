@@ -2,14 +2,14 @@
 layout: post
 title: Universities, donors, and undue influence
 date: 2019-06-10 # date of publication
-categories: 
-    - Academia
-    - Analysis
-    - Media
-tags: 
-    - Academic freedom
-    - Donor interference
-    - Hugh Culverhouse
+categories:
+  - Academia
+  - Analysis
+  - Media
+tags:
+  - Academic freedom
+  - Donor interference
+  - Hugh Culverhouse
 #excerpt: "A brief summary or excerpt of the blog post goes here."
 ---
 

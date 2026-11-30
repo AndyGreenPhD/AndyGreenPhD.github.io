@@ -3,10 +3,10 @@ layout: post
 title: CVS &#8211; Your customer privacy policy needs&nbsp;work
 date: 2018-02-05
 categories:
-    - Privacy
+  - Privacy
 tags:
-    - Customer data
-    - Policy
+  - Customer data
+  - Policy
 ---
 
 CVS, we need to talk.

@@ -3,9 +3,9 @@ layout: post
 title: Governor Deal vetoed SB 315. Now&nbsp;what?
 date: 2018-05-09
 categories:
-    - Legislation
+  - Legislation
 tags:
-    - Policy
+  - Policy
 ---
 
 Tuesday afternoon, Georgia Governor Nathan Deal [announced he had vetoed SB 315](https://gov.georgia.gov/press-releases/2018-05-08/deal-issues-2018-veto-statements).
@@ -13,7 +13,7 @@ Tuesday afternoon, Georgia Governor Nathan Deal [announced he had vetoed SB 315]
 If you have not read the governor's veto statement, I recommend you take a few minutes and do so. It is thoughtful, well-written, and seems to support the main concerns many groups had with the final version of the bill that reached the Governor's desk for consideration. Ultimately, the Governor felt that the bill needed further discussion, and asked for legislators to engage in further collaboration with the cybersecurity community:
 
 > After careful review and consideration of this legislation, including feedback from other stakeholders, I have concluded more discussion is required before enacting this cyber security legislation. The work done this session by the legislation’s sponsors and stakeholders provides a solid foundation for continued collaboration on this issue.  
->  It is my hope that legislators will work with the cyber security and law enforcement communities moving forward to develop a comprehensive policy that promotes national security, protects online information, and continues to advance Georgia’s position as a leader in the technology industry.
+> It is my hope that legislators will work with the cyber security and law enforcement communities moving forward to develop a comprehensive policy that promotes national security, protects online information, and continues to advance Georgia’s position as a leader in the technology industry.
 
 While it may seem appropriate to "celebrate" this veto, I would caution against doing so.
 

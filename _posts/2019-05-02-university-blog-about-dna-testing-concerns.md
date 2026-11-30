@@ -2,13 +2,13 @@
 layout: post
 title: University blog about DNA testing concerns
 date: 2019-05-02 # date of publication
-categories: 
-    - Privacy
-tags: 
-    - DNA
-    - Fourth Amendment
-    - Health Insurance
-    - Law Enforcement
+categories:
+  - Privacy
+tags:
+  - DNA
+  - Fourth Amendment
+  - Health Insurance
+  - Law Enforcement
 #excerpt: "A brief summary or excerpt of the blog post goes here."
 ---
 

@@ -2,10 +2,10 @@
 layout: post
 title: Student internship dilemmas – a case study
 date: 2019-06-19 # date of publication
-categories: 
-    - Academia
-    - Internships
-    - Organization behavior
+categories:
+  - Academia
+  - Internships
+  - Organization behavior
 #excerpt: "A brief summary or excerpt of the blog post goes here."
 ---
 

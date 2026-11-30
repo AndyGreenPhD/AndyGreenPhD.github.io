@@ -3,9 +3,9 @@ layout: post
 title: Spotlight profile in KSU student&nbsp;newspaper
 date: 2018-03-06
 categories:
-    - Media
+  - Media
 tags:
-    - Personal
+  - Personal
 ---
 
 For reasons that I don't fully understand, someone at the student newspaper thought I was interesting enough to warrant a spotlight article in this week's publication.

@@ -3,10 +3,10 @@ layout: post
 title: Students, are you asking the wrong&nbsp;questions?
 date: 2018-02-04
 categories:
-    - Academia
+  - Academia
 tags:
-    - Mentoring
-    - Students
+  - Mentoring
+  - Students
 ---
 
 Recently, two students stopped by my office, with different concerns. One student asked me the best way to get through a course I am teaching, which he is enrolled in. Another student stopped by to tell me about his inability to log in to our virtualized environment that we use for homework assignments. I’m not sure my comments were what either of the students was expecting, or hoping for. But, the exchange - as well as the things I asked the student to think about and consider - left me pondering this question:
@@ -27,7 +27,7 @@ In both cases, I think (hope, anyway) that the students left my office with a ne
 
 So, my questions to students regardless of major:
 
-  * Are you asking the wrong questions?
-  * Are you just trying to “get through” or are you trying to position yourself for longterm success by making the most of your educational opportunities?
-  * What are you doing to try and maximize the gain from your efforts, and what do you think you need from your faculty in order to make that happen?
-  * Have you even considered any of the questions above? If not, why not?
+- Are you asking the wrong questions?
+- Are you just trying to “get through” or are you trying to position yourself for longterm success by making the most of your educational opportunities?
+- What are you doing to try and maximize the gain from your efforts, and what do you think you need from your faculty in order to make that happen?
+- Have you even considered any of the questions above? If not, why not?

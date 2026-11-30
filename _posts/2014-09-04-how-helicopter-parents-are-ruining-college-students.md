@@ -3,9 +3,9 @@ layout: post
 title: How helicopter parents are ruining college students
 date: 2014-09-04
 categories:
-    - Academia
+  - Academia
 tags:
-    - Parents
+  - Parents
 ---
 
 Yes, this really does happen…

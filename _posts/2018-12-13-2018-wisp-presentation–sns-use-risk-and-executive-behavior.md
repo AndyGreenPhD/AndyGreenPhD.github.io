@@ -2,12 +2,12 @@
 layout: post
 title: 2018 WISP presentation – SNS Use, Risk, and Executive Behavior
 date: 2018-12-13 # date of publication
-categories: 
-    - Research
-tags: 
-    - Executive behavior
-    - Organization Risk
-    - Social Networking Sites
+categories:
+  - Research
+tags:
+  - Executive behavior
+  - Organization Risk
+  - Social Networking Sites
 
 #excerpt: "A brief summary or excerpt of the blog post goes here."
 ---

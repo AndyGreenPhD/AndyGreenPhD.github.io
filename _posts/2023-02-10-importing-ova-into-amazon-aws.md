@@ -24,8 +24,10 @@ CAVEAT – This process was successfully tested using an OVA. I do not know how 
 5. Edit the Description value in the import.json file and provide an appropriate description.
 6. Open a command prompt and navigate to the directory where you saved the import.json file
 7. Run the command `aws ec2 import-image --description "ENTER VALUE HERE" --disk-containers "file://import.json”`
+
 - `description` is a text value used to describe the import task.
 - `file://` points to the location of the saved import.json file. If you did not navigate to the directory where the file is located, you will need to specify the full path here.
+
 8. The import process will take a few minutes. Use the `aws ec2 describe-import-image-tasks` command to monitor import progress
 9. Once the import process is complete, verify the image is in the AMI library.
 10. Add tags to the AMI as appropriate to help you recall details such as the source of the OVA and any other relevant details.
@@ -34,7 +36,7 @@ CAVEAT – This process was successfully tested using an OVA. I do not know how 
 
 ## import.json file
 
-~~~
+```
 [
     {
       "Description": "OVA DESCRIPTION",
@@ -43,7 +45,7 @@ CAVEAT – This process was successfully tested using an OVA. I do not know how 
     }
 ]
 
-~~~
+```
 
 ---
 

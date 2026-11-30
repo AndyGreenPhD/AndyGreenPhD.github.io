@@ -2,66 +2,66 @@
 layout: post
 title: Fall 2018 password cracking lab results
 date: 2018-12-06 # date of publication
-categories: 
-    - Academia
-tags: 
-    - assignments
-    - password cracking
-    - Students
+categories:
+  - Academia
+tags:
+  - assignments
+  - password cracking
+  - Students
 
 #excerpt: "A brief summary or excerpt of the blog post goes here."
 ---
 
-So, I have been a distant admirer of Ming Chow’s ([@0xmchow](https://twitter.com/0xmchow)) [password cracking labs](https://mchow01.github.io/education/security/2018/11/10/password-cracking.html) for his students.  Each semester, I found myself thinking “green, you need to do this sometime…” but never quite got around to doing it.
+So, I have been a distant admirer of Ming Chow’s ([@0xmchow](https://twitter.com/0xmchow)) [password cracking labs](https://mchow01.github.io/education/security/2018/11/10/password-cracking.html) for his students. Each semester, I found myself thinking “green, you need to do this sometime…” but never quite got around to doing it.
 
-Until now…  🙂
+Until now… 🙂
 
-This semester, I created a list of accounts and passwords and gave it to students in all of my security classes, as an extra credit assignment.  Details can be found at <https://github.com/AndyGreenPhD/password_cracking_challenges>
+This semester, I created a list of accounts and passwords and gave it to students in all of my security classes, as an extra credit assignment. Details can be found at <https://github.com/AndyGreenPhD/password_cracking_challenges>
 
-Students were given a list of 20 passwords to try and crack.  The answers were as follows, along with the number of times the password was cracked:
+Students were given a list of 20 passwords to try and crack. The answers were as follows, along with the number of times the password was cracked:
 
-|Hash   |Username       |Password       |Count |
-| ---   | ---           | ---           | ---    |
-|NTLM 	|nsaban         |RollTide! 	    |18|
-|MD5 	|drummerguy     |paradiddle 	|18|
-|MD5 	|jdover 	    |1qaz 	        |18|
-|NTLM 	|jgarris 	    |SoftballCoach 	|16|
-|NTLM 	|rnason 	    |35PqAS 	    |16|
-|SHA512 |bward 	        |qwerty 	    |16|
-|NTLM 	|gkirby 	    |A)sD3$ 	    |15|
-|SHA512 |agreen 	    |Password! 	    |15|
-|NTLM 	|lcanada 	    |)&^%+n!1ast 	|12|
-|NTLM 	|dcoleman 	    |*(&^E2!a 	    |12|
-|MD5 	|slempesis 	    |P~as3 	        |12|
-|MD5 	|rgeorge 	    |Bolt01? 	    |10|
-|MD5 	|wremes 	    |8FrdS 	        |10|
-|SHA512 |ewharton 	    |R8)_^ 	        |4|
-|SHA512 |jrogers 	    |$asu3 	        |4|
-|MD5 	|ldennis 	    |*ASE@1-09sB 	|0|
-|MD5 	|mhollingsworth |*N<<:_)8AW 	|0|
-|SHA512 |twilliamson 	|charlestonrocks|0|
-|SHA512 |gnorton 	    |@#$LKJ)+B18 	|0|
-|SHA512 |fdover 	    |{ASTd590*&YT 	|0|
+| Hash   | Username       | Password        | Count |
+| ------ | -------------- | --------------- | ----- |
+| NTLM   | nsaban         | RollTide!       | 18    |
+| MD5    | drummerguy     | paradiddle      | 18    |
+| MD5    | jdover         | 1qaz            | 18    |
+| NTLM   | jgarris        | SoftballCoach   | 16    |
+| NTLM   | rnason         | 35PqAS          | 16    |
+| SHA512 | bward          | qwerty          | 16    |
+| NTLM   | gkirby         | A)sD3$          | 15    |
+| SHA512 | agreen         | Password!       | 15    |
+| NTLM   | lcanada        | )&^%+n!1ast     | 12    |
+| NTLM   | dcoleman       | \*(&^E2!a       | 12    |
+| MD5    | slempesis      | P~as3           | 12    |
+| MD5    | rgeorge        | Bolt01?         | 10    |
+| MD5    | wremes         | 8FrdS           | 10    |
+| SHA512 | ewharton       | R8)\_^          | 4     |
+| SHA512 | jrogers        | $asu3           | 4     |
+| MD5    | ldennis        | \*ASE@1-09sB    | 0     |
+| MD5    | mhollingsworth | \*N<<:\_)8AW    | 0     |
+| SHA512 | twilliamson    | charlestonrocks | 0     |
+| SHA512 | gnorton        | @#$LKJ)+B18     | 0     |
+| SHA512 | fdover         | {ASTd590\*&YT   | 0     |
 
-A total of 22 students submitted attempts, which equates to roughly 35% of eligible students.  I say “roughly” because my calculations are based on class enrollments, with some students being enrolled in multiple classes.
+A total of 22 students submitted attempts, which equates to roughly 35% of eligible students. I say “roughly” because my calculations are based on class enrollments, with some students being enrolled in multiple classes.
 
-The number of cracked passwords per student ranged from 15 to zero (zero because the student failed to follow directions when submitting the assignment).  The breakdown is as follows:
+The number of cracked passwords per student ranged from 15 to zero (zero because the student failed to follow directions when submitting the assignment). The breakdown is as follows:
 
-|# of passwords cracked |Student count |
-| ---                   | ---          |
-|15	                    |2|
-|14	                    |1|
-|12	                    |1|
-|11	                    |2|
-|10	                    |5|
-|9	                    |3|
-|7	                    |2|
-|6	                    |1|
-|5	                    |2|
-|4	                    |2|
-|0                      |1|
+| # of passwords cracked | Student count |
+| ---------------------- | ------------- |
+| 15                     | 2             |
+| 14                     | 1             |
+| 12                     | 1             |
+| 11                     | 2             |
+| 10                     | 5             |
+| 9                      | 3             |
+| 7                      | 2             |
+| 6                      | 1             |
+| 5                      | 2             |
+| 4                      | 2             |
+| 0                      | 1             |
 
-Since this is my first attempt at this assignment, I had no preconceived notions about how to grade the assignment.  Thus, anyone who followed directions and submitted the assignment correctly will get at least a 70.  Anyone who cracked 10 or more passwords will get a 100.  Failure to provide a description of their process will be a 10- point deduction from the final grade.
+Since this is my first attempt at this assignment, I had no preconceived notions about how to grade the assignment. Thus, anyone who followed directions and submitted the assignment correctly will get at least a 70. Anyone who cracked 10 or more passwords will get a 100. Failure to provide a description of their process will be a 10- point deduction from the final grade.
 
 Below are two of the better descriptions I received, and really gets to what I was hoping to achieve with this assignment – learn new things, explore tools and ways to get things done, and explain what you did so that I can see the work you put in:
 
@@ -71,4 +71,4 @@ Below are two of the better descriptions I received, and really gets to what I w
 
 Overall, I think the students who attempted the assignment learned something, and it was a low-stakes way for me to encourage outside learning with little to no extra overhead for me.
 
-Based on how things went this semester, I think I’ll try this again next semester but add some additional guidance for expectations.  Primarily, I was disappointed in the “descriptions” provided.  These are students in a business program, and so I expect more when it comes to writing and expressing themselves.  I’m not looking for “War and Peace” but I’m also not looking for just the name of the tool being used, either.
+Based on how things went this semester, I think I’ll try this again next semester but add some additional guidance for expectations. Primarily, I was disappointed in the “descriptions” provided. These are students in a business program, and so I expect more when it comes to writing and expressing themselves. I’m not looking for “War and Peace” but I’m also not looking for just the name of the tool being used, either.

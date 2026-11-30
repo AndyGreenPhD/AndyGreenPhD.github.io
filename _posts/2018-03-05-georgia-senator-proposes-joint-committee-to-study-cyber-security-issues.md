@@ -3,9 +3,9 @@ layout: post
 title: Georgia Senator proposes joint committee to study cyber security&nbsp;issues
 date: 2018-03-05
 categories:
-    - Legislation
+  - Legislation
 tags:
-    - Computer crimes
+  - Computer crimes
 ---
 
 [Senator Bruce Thompson](http://www.senate.ga.gov/senators/en-US/member.aspx?Member=844), one of the sponsors of SB 315, recently introduced a resolution to form a joint study committee to examine cyber security issues.

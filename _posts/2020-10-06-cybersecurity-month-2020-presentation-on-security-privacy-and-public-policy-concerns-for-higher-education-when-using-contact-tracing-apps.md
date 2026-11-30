@@ -2,21 +2,21 @@
 layout: post
 title: Cybersecurity Month 2020 presentation on Security, Privacy, and Public Policy concerns for Higher Education when using Contact Tracing Apps
 date: 2020-10-06 # date of publication
-categories: 
-    - Academia
-    - Analysis
-    - Organization behavior
-    - Privacy
-    - Students
-tags: 
-    - Contact tracing
-    - COVID-19
-    - Cybersecurity
-    - Information security
-    - Privacy
-    - Public policy
-    - Students
-    - University administrators
+categories:
+  - Academia
+  - Analysis
+  - Organization behavior
+  - Privacy
+  - Students
+tags:
+  - Contact tracing
+  - COVID-19
+  - Cybersecurity
+  - Information security
+  - Privacy
+  - Public policy
+  - Students
+  - University administrators
 #excerpt: "A brief summary or excerpt of the blog post goes here."
 ---
 

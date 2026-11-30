@@ -20,7 +20,7 @@
           {% if entry.date %}
             {% assign date = entry.date %}
           {% elsif start_date != '' %}
-            {% assign month_names = "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec" | split: ',' %}
+            {% assign month_names = 'Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec' | split: ',' %}
             {% assign start_parts = start_date | split: '-' %}
             {% if start_parts[1] %}
               {% assign start_month_index = start_parts[1] | minus: 1 %}

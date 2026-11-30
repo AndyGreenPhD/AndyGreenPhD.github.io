@@ -3,9 +3,9 @@ layout: post
 title: Lit Reviews Are Not Fun
 date: 2017-10-28
 categories:
-    - Research
+  - Research
 tags:
-    - Writing
+  - Writing
 ---
 
 Let me talk to you a little bit about literature reviews.

@@ -4,11 +4,11 @@ title: Converting VM images to Docker containers
 date: 2022-01-26
 categories: Research, Tips
 tags:
-    - Container
-    - Docker
-    - Ubuntu
-    - Virtual machine
-    - VM
+  - Container
+  - Docker
+  - Ubuntu
+  - Virtual machine
+  - VM
 ---
 
 I’m starting to experiment with Docker containers. From a pedagogical perspective, I see lots of opportunities to quickly and easily script environments to support hands-on lab objectives for my students. Being able to create a series of images, push them to a public Docker repo, and then store a Docker compose script in a Github repo for students to access and run as needed just seems like the way to go. Students can choose to run the lab environment locally, or they can stand up a cloud-based VM in AWS, Azure, Digital Ocean, Linode… you get the idea.
@@ -78,7 +78,6 @@ My current environment is a Win10 Enterprise System with WSL and Ubuntu app inst
     Directory listing from inside my container
 </div>
 
-
 You can also look at the state of the image and container by using Docker Desktop:
 
 <div class="row mt-3">
@@ -122,5 +121,3 @@ The output of the container name after running the command is confirmation that 
 </div>
 
 That’s it! We now have a VM image converted into a fully functional Docker container.
-
-
