@@ -519,7 +519,7 @@ WSB TV - MARTA confirms exit of executive in charge of troubled IT system
 
 **June 20**
 
-CBS46 TV - Karen Handel defeats Jon Ossoff in Georgia's 6th District (segment begins around the 8:08 mark)
+CBS46 TV - Karen Handel defeats Jon Ossoff in Georgia's 6th District
 
 **May 24**
 
