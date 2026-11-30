@@ -459,7 +459,7 @@ WSB TV - Fulton County ransomware attack
 
 **March 23**
 
-[WSB TV - MARTA study show transit agency had severe IT security problem](https://www.wsbtv.com/video?videoId=720806204&videoVersion=1.0)
+WSB TV - MARTA study show transit agency had severe IT security problem
 
 **March 22**
 
@@ -483,7 +483,7 @@ WSB TV - Fulton County ransomware attack
 
 **February 21**
 
-[WSB TV - IT expert criticizes how long MARTA is taking to correct problems that could affect riders](https://www.wsbtv.com/video?videoId=704630160&videoVersion=1.0)
+WSB TV - IT expert criticizes how long MARTA is taking to correct problems that could affect riders
 
 **February 15**
 
@@ -503,7 +503,7 @@ WSB TV - Fulton County ransomware attack
 
 **November 13**
 
-[WSB TV - Confidential report shows MARTA paid contractor multimillion dollar contract after repeatedly not doing work](https://2wsb.tv/2mnI9HM)
+WSB TV - Confidential report shows MARTA paid contractor multimillion dollar contract after repeatedly not doing work
 
 **October 11**
 
@@ -511,7 +511,7 @@ WSB TV - Fulton County ransomware attack
 
 **October 5**
 
-[WSB TV - MARTA confirms exit of executive in charge of troubled IT system](https://2wsb.tv/2kr7z6n)
+WSB TV - MARTA confirms exit of executive in charge of troubled IT system
 
 **June 21**
 
@@ -547,7 +547,7 @@ WSB TV - MARTA disagrees with experts calling its IT operation 'chaotic'
 
 **January 2**
 
-[WSB TV - MARTA hearing at Georgia State Capitol](https://www.wsbtv.com/video?videoId=481264570&videoVersion=1.0)
+WSB TV - MARTA hearing at Georgia State Capitol
 
 ---
 
@@ -603,7 +603,7 @@ Fox 5 Atlanta TV - Twitter, Cyber Mobs
 
 **January 16**
 
-[Kennesaw State University - Blackhat, Whitehat: Understanding Cyber Lingo](https://kennesawstatehootfeed.wordpress.com/2015/01/16/blackhat-whitehat-understanding-cyber-lingo/)
+Kennesaw State University - Blackhat, Whitehat: Understanding Cyber Lingo
 
 ---
 
@@ -611,4 +611,4 @@ Fox 5 Atlanta TV - Twitter, Cyber Mobs
 
 **December 14**
 
-[WSB TV - Fake Twitter Account Causing Headaches for Local Police Department](https://www.wsbtv.com/videos/news/fake-twitter-account-causing-headaches-for-local/vC5LLX/)
+WSB TV - Fake Twitter Account Causing Headaches for Local Police Department
