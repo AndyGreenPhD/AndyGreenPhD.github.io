@@ -443,7 +443,7 @@ WSB TV - Fulton County ransomware attack
 
 **March 26**
 
-[WXIA TV - Recovery from Atlanta cyber attack could take months](https://www.11alive.com/video/news/local/cyber-security-expert-full-recovery-from-atlanta-cyber-attack-could-take-months/85-8048003)
+[WXIA TV - Recovery from Atlanta cyber attack could take months](https://www.11alive.com/article/news/expert-full-recovery-from-cyber-attack-for-atlanta-could-take-months/85-532355971)
 
 **March 25**
 
@@ -507,7 +507,7 @@ WSB TV - Confidential report shows MARTA paid contractor multimillion dollar con
 
 **October 11**
 
-[CBS46 TV - Trust and Caution](https://www.cbs46.com/clip/13806833/trust-and-caution)
+[CBS46 TV - Trust and Caution](https://www.kennesaw.edu/news/stories/2017/andy-green-equifax-cbs46.php)
 
 **October 5**
 
@@ -519,7 +519,7 @@ WSB TV - MARTA confirms exit of executive in charge of troubled IT system
 
 **June 20**
 
-[CBS46 TV - Karen Handel defeats Jon Ossoff in Georgia's 6th District (segment begins around the 8:08 mark)](https://www.cbs46.com/clip/13429590/karen-handel-defeats-jon-ossoff-in-georgias-6th-district)
+CBS46 TV - Karen Handel defeats Jon Ossoff in Georgia's 6th District (segment begins around the 8:08 mark)
 
 **May 24**
 
@@ -555,7 +555,7 @@ WSB TV - MARTA hearing at Georgia State Capitol
 
 **December 15**
 
-[WXIA TV - Yahoo says hackers stole information from over 1 billion accounts](https://www.11alive.com/news/yahoo-says-hackers-stole-information-from-over-1-billion-accounts/370167219)
+[WXIA TV - Yahoo says hackers stole information from over 1 billion accounts](https://www.11alive.com/article/news/yahoo-says-hackers-stole-information-from-over-1-billion-accounts/85-370167219)
 
 **October 21**
 
