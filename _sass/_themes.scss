@@ -213,8 +213,9 @@ html[data-theme-setting="light"] {
 // Nov 2026); remove them once the Gemfile pins al_folio_cv >= 1.0.3.
 // The date-column rules keep long date ranges from overlapping entry titles.
 // -----------------------------------------------------------------------------
-table.table-cv td,
-table.table-cv th {
+// Scoped under .cv so it outranks al_folio_core's `table:not(.table) td` divider rule.
+.cv table.table-cv td,
+.cv table.table-cv th {
   border-top: 0;
 }
 .cv ul.list-group {
