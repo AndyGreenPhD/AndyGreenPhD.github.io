@@ -15,7 +15,7 @@ nav_order: 5
 
 **October 29**
 
-[WRDW - Warrants show how close Ga. school might have come to a massacre](https://www.wrdw.com/2026/10/29/suspects-had-detailed-plan-ga-school-shooting-warrants-say/)
+[WRDW TV - Warrants show how close Ga. school might have come to a massacre](https://www.wrdw.com/2026/10/29/suspects-had-detailed-plan-ga-school-shooting-warrants-say/)
 
 **October 27**
 
